@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sachin Kumar
 
-### 📊 Data Analyst | Excel | SQL | Python | Power BI
+### 📊 Data Analyst | Excel | SQL | Power BI | Python
 
 I analyze data to find useful insights and create meaningful reports and dashboards.
 
